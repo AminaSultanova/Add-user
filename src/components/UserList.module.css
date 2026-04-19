@@ -16,3 +16,11 @@
  display:flex;
  justify-content:space-between;
 }
+
+.users button{
+background:#4f005f;
+color:white;
+border:none;
+padding:5px 12px;
+cursor:pointer;
+}

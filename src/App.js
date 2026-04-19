@@ -13,12 +13,23 @@ function App() {
    });
  };
 
+ //удаление пользователя
+ const deleteUserHandler = (userName) => {
+
+   setUsers((prevUsers) => {
+      return prevUsers.filter(
+         user => user.name !== userName
+      );
+   });
+
+ };
+
  return (
    <Fragment>
     {/*передаем функцию добавления в форму*/}
       <AddUser onAdd={addUserHandler} />
       {/*передаем список пользователей в компонент списка*/}
-      <UserList users={users} />
+      <UserList users={users} onDelete={deleteUserHandler}/>
    </Fragment>
  );
 }
