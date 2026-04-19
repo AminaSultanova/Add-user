@@ -9,6 +9,7 @@ Simple React application for adding users.
 - validate age
 - show error modal
 - display users list
+- delete user
 
 ## Run project
 
